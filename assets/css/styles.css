@@ -1143,6 +1143,10 @@ img, video {
   flex-shrink: 0;
 }
 
+.grow {
+  flex-grow: 1;
+}
+
 .-rotate-\[90deg\] {
   --tw-rotate:-90deg;
 }
@@ -2539,6 +2543,9 @@ p {
   }
   .lg\:-ml-48 {
     margin-left: -12rem;
+  }
+  .lg\:-mr-\[75\%\] {
+    margin-right: -75%;
   }
   .lg\:mb-0 {
     margin-bottom: 0;
