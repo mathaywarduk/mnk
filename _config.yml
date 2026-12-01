@@ -11,6 +11,8 @@ exclude:
   - tailwind.config.js
   - publish.sh
 permalink: /:year/:title
+# Show posts dated in the future (e.g. January 2027) rather than hiding them
+future: true
 image_widths: [320, 480, 640, 800, 1024, 1280, 1600, 1920, 2560]
 jekyll-minifier:
   # CSS is minified by cssnano (see postcss.config.js) – this one breaks clamp()
